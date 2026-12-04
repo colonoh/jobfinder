@@ -38,7 +38,7 @@ def test_to_job_row_absent_fields_are_none(board_json):
 def test_to_job_row_maps_listing_fields(board_json):
     source = board_json["jobs"][0]
     row = to_job_row(parse_board(board_json)[0])
-    assert row["ashby_id"] == source["id"]
+    assert row["ats_job_id"] == source["id"]
     assert row["title"] == source["title"]
     assert row["job_url"] == source["jobUrl"]
     assert row["workplace_type"] == source["workplaceType"]

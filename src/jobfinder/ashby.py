@@ -6,7 +6,6 @@ import os
 import sqlite3
 import sys
 import time
-from dataclasses import dataclass
 from datetime import UTC, datetime
 from typing import Literal
 from urllib.parse import urlsplit
@@ -15,6 +14,7 @@ import requests
 from pydantic import BaseModel, ConfigDict, ValidationError
 
 from jobfinder import db
+from jobfinder.db import RunSummary  # re-exported: part of this module's public interface
 
 API_URL = "https://api.ashbyhq.com/posting-api/job-board/{slug}"
 BOARD_HOST = "jobs.ashbyhq.com"
@@ -39,23 +39,6 @@ class FetchFailed(AshbyError):
 
 class UnexpectedFormat(AshbyError):
     pass
-
-
-@dataclass(frozen=True)
-class RunSummary:
-    slug: str
-    found: int
-    added: int
-    updated: int
-    unchanged: int
-    closed: int
-    reopened: int
-
-    def __str__(self) -> str:
-        return (
-            f"{self.slug}: found={self.found} added={self.added} updated={self.updated} "
-            f"unchanged={self.unchanged} closed={self.closed} reopened={self.reopened}"
-        )
 
 
 # --- Upstream contract: Ashby Job Postings API v1. Description fields are deliberately not declared. ---
@@ -138,7 +121,7 @@ def to_job_row(p: Posting) -> dict:
     locations = [p.location] if p.location else []
     locations += [s.location for s in p.secondaryLocations]
     return {
-        "ashby_id": p.id,
+        "ats_job_id": p.id,
         "title": p.title,
         "department": p.department,
         "team": p.team,
@@ -160,9 +143,9 @@ def ingest_board(url: str, conn: sqlite3.Connection, session: requests.Session, 
     try:
         rows = [to_job_row(p) for p in parse_board(fetch_board(slug, session))]
     except AshbyError as exc:
-        db.record_failure(conn, slug, str(exc), now)
+        db.record_failure(conn, "ashby", slug, str(exc), now)
         raise
-    return RunSummary(slug, **db.apply_board(conn, slug, board_url, rows, now))
+    return db.apply_board(conn, "ashby", slug, board_url, rows, now)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -172,7 +155,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--delay", type=float, default=1.0, help="seconds between boards")
     args = parser.parse_args(argv)
 
-    conn = db.connect(args.db)
+    try:
+        conn = db.connect(args.db)
+    except RuntimeError as exc:  # unsupported schema version (FR-015)
+        print(f"{args.db}: ERROR {exc}", file=sys.stderr)
+        return 1
     session = requests.Session()
     failed = False
     for i, url in enumerate(args.urls):

@@ -21,17 +21,19 @@ A website for collecting and reviewing (startup) job postings.
 - Runs on Linux via Docker
 - Stretch goal: hosted on AWS
 - Stretch goal: task's executed on AWS lambda with some sort of control panel to manage them
-## Running the Ashby ingester
+## Collecting jobs (Ashby and Greenhouse)
 
-Collects the open jobs from one or more Ashby job boards into a local SQLite database (`data/jobfinder.db` by default; override with `--db` or `JOBFINDER_DB`). Job descriptions are not stored.
+Collects the open jobs from Ashby and Greenhouse job boards into one local SQLite database (`data/jobfinder.db` by default; override with `--db` or `JOBFINDER_DB`). Both components share the same storage format (schema v2). A database from an older schema (v1) is refused: delete it and collect again. Job descriptions are not stored.
 
 ```bash
 uv sync
 uv run python -m jobfinder.ashby https://jobs.ashbyhq.com/ashby https://jobs.ashbyhq.com/linear
+uv run python -m jobfinder.greenhouse https://job-boards.greenhouse.io/discord
 
-# or with Docker
+# or with Docker: name the component to run
 docker build -t jobfinder .
-docker run --rm -v "$PWD/data:/app/data" jobfinder https://jobs.ashbyhq.com/ashby
+docker run --rm -v "$PWD/data:/app/data" jobfinder jobfinder.ashby https://jobs.ashbyhq.com/ashby
+docker run --rm -v "$PWD/data:/app/data" jobfinder jobfinder.greenhouse https://job-boards.greenhouse.io/discord
 ```
 
-Tests: `uv run pytest` (offline) and `uv run pytest -m live` (5 real boards). Full validation steps are in [specs/001-ashby-job-ingest/quickstart.md](specs/001-ashby-job-ingest/quickstart.md).
+Tests: `uv run pytest` (offline) and `uv run pytest -m live` (5 real boards per ATS). Validation steps: [Ashby quickstart](specs/001-ashby-job-ingest/quickstart.md), [Greenhouse quickstart](specs/003-greenhouse-job-ingest/quickstart.md).
