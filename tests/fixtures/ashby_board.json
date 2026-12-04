@@ -1,0 +1,625 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "7458d4e9-da2e-47bd-98cb-adfda43d42b2",
+      "title": "Engineering Manager - EU",
+      "department": "Engineering",
+      "team": "EMEA Engineering",
+      "employmentType": "FullTime",
+      "location": "Remote - European Union",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [
+        {
+          "location": "Spain",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Spain",
+              "addressCountry": "Spain",
+              "addressLocality": "Spain"
+            }
+          }
+        },
+        {
+          "location": "Italy",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "",
+              "addressCountry": "Italy",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Germany",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Germany",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Remote - European Union",
+          "address": {
+            "postalAddress": {
+              "postalCode": "",
+              "addressRegion": "",
+              "addressCountry": "European Union",
+              "addressLocality": ""
+            }
+          }
+        }
+      ],
+      "publishedAt": "2024-03-04T14:29:08.532+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {
+        "postalAddress": {
+          "postalCode": "",
+          "addressRegion": "",
+          "addressCountry": "European Union",
+          "addressLocality": ""
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/7458d4e9-da2e-47bd-98cb-adfda43d42b2",
+      "applyUrl": "https://jobs.ashbyhq.com/Ashby/7458d4e9-da2e-47bd-98cb-adfda43d42b2/application",
+      "descriptionHtml": "DESCRIPTION-PLACEHOLDER",
+      "descriptionPlain": "DESCRIPTION-PLACEHOLDER",
+      "compensation": {
+        "compensationTierSummary": "\u20ac150K \u2013 \u20ac250K \u2022 Offers Equity \u2022 Offers Bonus",
+        "scrapeableCompensationSalarySummary": "\u20ac150K - \u20ac250K",
+        "compensationTiers": [
+          {
+            "id": "f1284fac-20e9-4ed0-9a10-776d526a636c",
+            "tierSummary": "\u20ac150K \u2013 \u20ac250K \u2022 Offers Equity \u2022 Offers Bonus",
+            "title": "EU",
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "da741ab6-ff38-4fc2-b7b7-c1ccd7260347",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "id": "04679796-e0e4-4d9b-a5c0-0cad3ff8ae95",
+                "summary": "Offers Bonus",
+                "compensationType": "Bonus",
+                "interval": "1 YEAR",
+                "currencyCode": "EUR",
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "id": "201b8495-aa7c-417d-923b-94fced49b246",
+                "summary": "\u20ac150K \u2013 \u20ac250K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "EUR",
+                "minValue": 150000,
+                "maxValue": 250000
+              }
+            ]
+          }
+        ],
+        "summaryComponents": [
+          {
+            "compensationType": "EquityPercentage",
+            "interval": "NONE",
+            "currencyCode": null,
+            "minValue": null,
+            "maxValue": null
+          },
+          {
+            "compensationType": "Bonus",
+            "interval": "1 YEAR",
+            "currencyCode": "EUR",
+            "minValue": null,
+            "maxValue": null
+          },
+          {
+            "compensationType": "Salary",
+            "interval": "1 YEAR",
+            "currencyCode": "EUR",
+            "minValue": 150000,
+            "maxValue": 250000
+          }
+        ]
+      }
+    },
+    {
+      "id": "86a60834-ba64-484d-9658-afa1bc97a957",
+      "title": "Mid Market Account Executive - EMEA (French Speaking)",
+      "employmentType": "FullTime",
+      "location": "France",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [
+        {
+          "location": "United Kingdom",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "",
+              "addressCountry": "United Kingdom",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Belgium",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "",
+              "addressCountry": "Belgium",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Germany",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Germany",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Switzerland",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "",
+              "addressCountry": "Switzerland",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Ireland",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "",
+              "addressCountry": "Ireland",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Austria",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Austria"
+            }
+          }
+        },
+        {
+          "location": "Spain",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Spain"
+            }
+          }
+        },
+        {
+          "location": "Stuttgart",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Baden-Wurttemberg",
+              "addressCountry": "Germany",
+              "addressLocality": "Stuttgart"
+            }
+          }
+        },
+        {
+          "location": "Berlin",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "",
+              "addressCountry": "Germany",
+              "addressLocality": "Berlin"
+            }
+          }
+        }
+      ],
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "",
+          "addressCountry": "France",
+          "addressLocality": ""
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/86a60834-ba64-484d-9658-afa1bc97a957",
+      "descriptionHtml": "DESCRIPTION-PLACEHOLDER",
+      "descriptionPlain": "DESCRIPTION-PLACEHOLDER",
+      "department": null
+    },
+    {
+      "id": "f40ef345-82a8-4956-9150-193b4fdf8183",
+      "title": "Senior Product Designer",
+      "department": "Design",
+      "team": "Design",
+      "employmentType": "FullTime",
+      "location": "Remote - US",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [
+        {
+          "location": "Austin",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Texas",
+              "addressCountry": "USA",
+              "addressLocality": "Austin"
+            }
+          }
+        },
+        {
+          "location": "Los Angeles",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "California",
+              "addressCountry": "USA",
+              "addressLocality": "Los Angeles"
+            }
+          }
+        },
+        {
+          "location": "Portland",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Oregon",
+              "addressCountry": "USA",
+              "addressLocality": "Portland"
+            }
+          }
+        },
+        {
+          "location": "Salt Lake City",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Utah",
+              "addressCountry": "USA",
+              "addressLocality": "Salt Lake City"
+            }
+          }
+        },
+        {
+          "location": "Waterloo",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Ontario",
+              "addressCountry": "Canada",
+              "addressLocality": "Waterloo"
+            }
+          }
+        },
+        {
+          "location": "Boston",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Massachusetts",
+              "addressCountry": "USA",
+              "addressLocality": "Boston"
+            }
+          }
+        },
+        {
+          "location": "Remote - Canada",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "",
+              "addressCountry": "Canada",
+              "addressLocality": ""
+            }
+          }
+        },
+        {
+          "location": "Seattle",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Washington",
+              "addressCountry": "USA",
+              "addressLocality": "Seattle"
+            }
+          }
+        },
+        {
+          "location": "New York",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "New York",
+              "addressCountry": "USA",
+              "addressLocality": "New York"
+            }
+          }
+        },
+        {
+          "location": "San Francisco",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "CA",
+              "addressCountry": "USA",
+              "addressLocality": "San Francisco"
+            }
+          }
+        },
+        {
+          "location": "Vancouver",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "British Columbia",
+              "addressCountry": "Canada",
+              "addressLocality": "Vancouver"
+            }
+          }
+        },
+        {
+          "location": "Denver",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Colorado",
+              "addressCountry": "USA",
+              "addressLocality": "Denver"
+            }
+          }
+        },
+        {
+          "location": "Toronto",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Ontario",
+              "addressCountry": "Canada",
+              "addressLocality": "Toronto"
+            }
+          }
+        },
+        {
+          "location": "Chicago",
+          "address": {
+            "postalAddress": {
+              "addressRegion": "Illinois",
+              "addressCountry": "USA",
+              "addressLocality": "Chicago"
+            }
+          }
+        }
+      ],
+      "publishedAt": "2025-12-05T22:43:22.147+00:00",
+      "isListed": false,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "",
+          "addressCountry": "United States",
+          "addressLocality": ""
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/f40ef345-82a8-4956-9150-193b4fdf8183",
+      "applyUrl": "https://jobs.ashbyhq.com/Ashby/f40ef345-82a8-4956-9150-193b4fdf8183/application",
+      "descriptionHtml": "DESCRIPTION-PLACEHOLDER",
+      "descriptionPlain": "DESCRIPTION-PLACEHOLDER",
+      "compensation": {
+        "compensationTierSummary": "$160K \u2013 $225K \u2022 Offers Equity \u2022 Multiple Ranges",
+        "scrapeableCompensationSalarySummary": "$160K - $225K",
+        "compensationTiers": [
+          {
+            "id": "871fc919-3423-4f62-aa0a-d7e8889d8cd9",
+            "tierSummary": "$170K \u2013 $225K \u2022 Offers Equity",
+            "title": "US: San Francisco & New York",
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "71761eae-1947-40bc-b401-98313e3514a5",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "id": "d93993e0-79ce-4d95-a99f-af192215b23b",
+                "summary": "$170K \u2013 $225K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 170000,
+                "maxValue": 225000
+              }
+            ]
+          },
+          {
+            "id": "422b825b-a712-4462-a022-221032dfa1e7",
+            "tierSummary": "$165K \u2013 $220K \u2022 Offers Equity",
+            "title": "US: LA, Boston, Seattle, D.C.",
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "0c11567e-7a1e-44f9-8c9d-90e9793bb67d",
+                "summary": "$165K \u2013 $220K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 165000,
+                "maxValue": 220000
+              },
+              {
+                "id": "7b1554fb-5100-4817-afc8-33e3e657329f",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              }
+            ]
+          },
+          {
+            "id": "f4756289-eec4-4963-9d0e-c95a02806c07",
+            "tierSummary": "$160K \u2013 $205K \u2022 Offers Equity",
+            "title": "US: All Other Locations",
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "4e8fee1b-29b9-41c6-adc9-8b1da48c1745",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "id": "d7a92ebe-661e-42d8-acd4-d03c799bc826",
+                "summary": "$160K \u2013 $205K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 160000,
+                "maxValue": 205000
+              }
+            ]
+          },
+          {
+            "id": "d0ae9f0a-512b-483d-b591-714e9f8f68e9",
+            "tierSummary": "CA$145K \u2013 CA$190K \u2022 Offers Equity",
+            "title": "Canada: Toronto & Vancouver",
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "4a163fb4-0ef6-44aa-adf1-3afdf5e56617",
+                "summary": "CA$145K \u2013 CA$190K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "CAD",
+                "minValue": 145000,
+                "maxValue": 190000
+              },
+              {
+                "id": "adbecbb1-2185-4038-a348-8b5132d9a7d4",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              }
+            ]
+          },
+          {
+            "id": "582ad563-0085-4bbe-bff5-ac0497589d6a",
+            "tierSummary": "CA$135K \u2013 CA$180K \u2022 Offers Equity",
+            "title": "Canada: All Other Locations",
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "ca957652-f745-46af-952a-eb8c69ee7f40",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "id": "d29d0203-2309-415e-bf2e-a4d40475743c",
+                "summary": "CA$135K \u2013 CA$180K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "CAD",
+                "minValue": 135000,
+                "maxValue": 180000
+              }
+            ]
+          }
+        ],
+        "summaryComponents": [
+          {
+            "compensationType": "EquityPercentage",
+            "minValue": null,
+            "maxValue": null,
+            "interval": "1 YEAR"
+          },
+          {
+            "minValue": 160000,
+            "maxValue": 225000,
+            "currencyCode": "USD",
+            "interval": "1 YEAR",
+            "compensationType": "Salary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d573471b-2005-482c-9fbf-d1df9550cb57",
+      "title": "Engineering Manager - UK",
+      "department": "Engineering",
+      "team": "EMEA Engineering",
+      "employmentType": "FullTime",
+      "location": "United Kingdom",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [],
+      "publishedAt": "2025-04-01T14:39:51.428+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "",
+          "addressCountry": "United Kingdom",
+          "addressLocality": ""
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/Ashby/d573471b-2005-482c-9fbf-d1df9550cb57",
+      "applyUrl": "https://jobs.ashbyhq.com/Ashby/d573471b-2005-482c-9fbf-d1df9550cb57/application",
+      "descriptionHtml": "DESCRIPTION-PLACEHOLDER",
+      "descriptionPlain": "DESCRIPTION-PLACEHOLDER",
+      "compensation": {
+        "compensationTierSummary": "\u00a3150K \u2013 \u00a3250K",
+        "scrapeableCompensationSalarySummary": "\u00a3150K - \u00a3250K",
+        "compensationTiers": [
+          {
+            "id": "e4d74e59-a5e9-4d24-b85f-6c40b5fa4674",
+            "tierSummary": "\u00a3150K \u2013 \u00a3250K",
+            "title": "UK",
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "e3e53638-aaf2-4502-b2ba-65d60cd01694",
+                "summary": "\u00a3150K \u2013 \u00a3250K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "GBP",
+                "minValue": 150000,
+                "maxValue": 250000
+              }
+            ]
+          }
+        ],
+        "summaryComponents": [
+          {
+            "compensationType": "EquityPercentage",
+            "interval": "NONE",
+            "currencyCode": null,
+            "minValue": null,
+            "maxValue": 0.16
+          },
+          {
+            "compensationType": "Salary",
+            "interval": "1 YEAR",
+            "currencyCode": "GBP",
+            "minValue": 150000,
+            "maxValue": 250000
+          }
+        ]
+      }
+    }
+  ]
+}
