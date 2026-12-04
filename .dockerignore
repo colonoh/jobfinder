@@ -1,0 +1,13 @@
+.git/
+.venv/
+.claude/
+.specify/
+specs/
+tests/
+data/
+__pycache__/
+*.pyc
+.env*
+*.log
+Dockerfile*
+.dockerignore
