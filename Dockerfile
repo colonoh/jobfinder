@@ -6,4 +6,4 @@ COPY src ./src
 RUN uv sync --frozen --no-dev
 ENV PATH="/app/.venv/bin:$PATH"
 VOLUME /app/data
-ENTRYPOINT ["python", "-m", "jobfinder.ashby"]
+ENTRYPOINT ["python", "-m"]

@@ -1,0 +1,207 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8303967?gh_jid=8303967",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3590384,
+      "location": {
+        "name": "Milan, Italy"
+      },
+      "metadata": [
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        },
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Hybrid",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8303967,
+      "updated_at": "2026-12-03T01:52:23-05:00",
+      "requisition_id": "ONE",
+      "title": "Manager, Key Accounts - Hotels",
+      "company_name": "Airbnb",
+      "first_published": "2026-10-21T04:40:46-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "DESCRIPTION-PLACEHOLDER",
+      "departments": [
+        {
+          "id": 57796,
+          "name": "Sales",
+          "child_ids": [],
+          "parent_id": 73691
+        }
+      ],
+      "offices": [
+        {
+          "id": 155,
+          "name": "Barcelona, Spain",
+          "location": "Barcelona, Spain",
+          "child_ids": [],
+          "parent_id": 64284
+        },
+        {
+          "id": 153,
+          "name": "Berlin, Germany",
+          "location": "Berlin, Germany",
+          "child_ids": [],
+          "parent_id": 64286
+        },
+        {
+          "id": 154,
+          "name": "Dublin, Ireland",
+          "location": "Dublin, Ireland",
+          "child_ids": [],
+          "parent_id": 64282
+        },
+        {
+          "id": 151,
+          "name": "London, United Kingdom",
+          "location": "London, United Kingdom",
+          "child_ids": [],
+          "parent_id": 64290
+        },
+        {
+          "id": 177,
+          "name": "Milan, Italy",
+          "location": "Milan, Italy",
+          "child_ids": [],
+          "parent_id": 64280
+        },
+        {
+          "id": 178,
+          "name": "Paris, France",
+          "location": "Paris, France",
+          "child_ids": [],
+          "parent_id": 64281
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8365363?gh_jid=8365363",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3614972,
+      "location": {
+        "name": "Barcelona, Spain"
+      },
+      "metadata": [
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        },
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Hybrid",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8365363,
+      "requisition_id": "ONE",
+      "title": "Account Executive (Hotels)",
+      "company_name": "Airbnb",
+      "language": "en",
+      "application_deadline": null,
+      "content": "DESCRIPTION-PLACEHOLDER",
+      "departments": [],
+      "offices": [],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://careers.airbnb.com/positions/8345532?gh_jid=8345532",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3607261,
+      "location": {
+        "name": "Japan"
+      },
+      "metadata": [
+        {
+          "id": 9245691,
+          "name": "Is this job part of ACC?",
+          "value": false,
+          "value_type": "yes_no"
+        },
+        {
+          "id": 10216612,
+          "name": "Workplace Type",
+          "value": "Remote",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8345532,
+      "updated_at": "2026-12-03T01:52:23-05:00",
+      "requisition_id": "ONE",
+      "title": "AirCover Specialist, Claims Experience",
+      "company_name": "Airbnb",
+      "first_published": "2026-11-02T03:52:24-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "DESCRIPTION-PLACEHOLDER",
+      "departments": [
+        {
+          "id": 249,
+          "name": "Community Support",
+          "child_ids": [],
+          "parent_id": 73698
+        }
+      ],
+      "offices": [
+        {
+          "id": 64274,
+          "name": "Japan",
+          "location": null,
+          "child_ids": [
+            625
+          ],
+          "parent_id": 17517
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    }
+  ],
+  "meta": {
+    "total": 3
+  }
+}

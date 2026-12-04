@@ -13,11 +13,13 @@ def test_ingest_board_saves_listed_jobs(conn, now, board_json):
     summary = ingest_board(URL, conn, requests.Session(), now)
 
     assert (summary.found, summary.added) == (3, 3)
-    rows = conn.execute("SELECT * FROM jobs WHERE board_slug = 'ashby'").fetchall()
+    rows = conn.execute(
+        "SELECT j.* FROM jobs j JOIN boards b ON b.id = j.board_id WHERE b.ats = 'ashby' AND b.slug = 'ashby'"
+    ).fetchall()
     assert len(rows) == 3
     assert all(r["closed_at"] is None for r in rows)
     assert all(r["first_seen_at"] == r["last_seen_at"] == now.isoformat() for r in rows)
-    board = conn.execute("SELECT * FROM boards WHERE slug = 'ashby'").fetchone()
+    board = conn.execute("SELECT * FROM boards WHERE ats = 'ashby' AND slug = 'ashby'").fetchone()
     assert board["url"] == URL and board["ats"] == "ashby"
     request = responses.calls[0].request
     assert request.headers["User-Agent"].startswith("jobfinder/")
@@ -77,7 +79,7 @@ def test_failures_leave_jobs_untouched(conn, now, board_json, mock, error):
         ingest_board(URL, conn, requests.Session(), now + timedelta(days=1))
 
     assert snapshot(conn) == before  # nothing closed or changed (FR-008)
-    board = conn.execute("SELECT * FROM boards WHERE slug = 'ashby'").fetchone()
+    board = conn.execute("SELECT * FROM boards WHERE ats = 'ashby' AND slug = 'ashby'").fetchone()
     assert board["last_error"]
     assert board["last_success_at"] == first_success
     assert board["last_attempt_at"] == (now + timedelta(days=1)).isoformat()
