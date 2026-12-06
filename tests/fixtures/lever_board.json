@@ -1,0 +1,140 @@
+[
+  {
+    "additionalPlain": "DESCRIPTION-PLACEHOLDER",
+    "additional": "DESCRIPTION-PLACEHOLDER",
+    "categories": {
+      "commitment": "Full-time",
+      "department": "Software",
+      "location": "Foster City, CA",
+      "team": "Autonomy Software",
+      "allLocations": [
+        "Foster City, CA",
+        "Boston, MA"
+      ]
+    },
+    "createdAt": 1683143740978,
+    "descriptionPlain": "DESCRIPTION-PLACEHOLDER",
+    "description": "DESCRIPTION-PLACEHOLDER",
+    "id": "36377a76-8c8d-495c-abe4-82ebae3d6581",
+    "lists": [
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      },
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      },
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      }
+    ],
+    "salaryRange": {
+      "currency": "USD",
+      "interval": "per-year-salary",
+      "min": 324000,
+      "max": 389000
+    },
+    "salaryDescription": "DESCRIPTION-PLACEHOLDER",
+    "salaryDescriptionPlain": "DESCRIPTION-PLACEHOLDER",
+    "text": "Senior Staff Software Engineer - Perception & Sensing",
+    "country": "US",
+    "workplaceType": "onsite",
+    "opening": "DESCRIPTION-PLACEHOLDER",
+    "openingPlain": "DESCRIPTION-PLACEHOLDER",
+    "descriptionBody": "DESCRIPTION-PLACEHOLDER",
+    "descriptionBodyPlain": "DESCRIPTION-PLACEHOLDER",
+    "hostedUrl": "https://jobs.lever.co/zoox/36377a76-8c8d-495c-abe4-82ebae3d6581",
+    "applyUrl": "https://jobs.lever.co/zoox/36377a76-8c8d-495c-abe4-82ebae3d6581/apply"
+  },
+  {
+    "additionalPlain": "DESCRIPTION-PLACEHOLDER",
+    "additional": "DESCRIPTION-PLACEHOLDER",
+    "categories": {
+      "department": "Zoox Internships",
+      "location": "Foster City, CA",
+      "allLocations": [
+        "Foster City, CA"
+      ]
+    },
+    "descriptionPlain": "DESCRIPTION-PLACEHOLDER",
+    "description": "DESCRIPTION-PLACEHOLDER",
+    "id": "0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+    "lists": [
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      },
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      },
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      },
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      }
+    ],
+    "text": "AI Engineering Intern, Operational Safety [Summer 2027]",
+    "country": "US",
+    "workplaceType": "unspecified",
+    "opening": "DESCRIPTION-PLACEHOLDER",
+    "openingPlain": "DESCRIPTION-PLACEHOLDER",
+    "descriptionBody": "DESCRIPTION-PLACEHOLDER",
+    "descriptionBodyPlain": "DESCRIPTION-PLACEHOLDER",
+    "hostedUrl": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+    "applyUrl": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1/apply"
+  },
+  {
+    "additionalPlain": "DESCRIPTION-PLACEHOLDER",
+    "additional": "DESCRIPTION-PLACEHOLDER",
+    "categories": {
+      "commitment": "Full-time",
+      "department": "Software",
+      "location": "Foster City, CA",
+      "team": "Software Systems",
+      "allLocations": [
+        "Foster City, CA"
+      ]
+    },
+    "createdAt": 1794607795192,
+    "descriptionPlain": "DESCRIPTION-PLACEHOLDER",
+    "description": "DESCRIPTION-PLACEHOLDER",
+    "id": "1825c7df-ea96-4a2d-b57b-609a61300382",
+    "lists": [
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      },
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      },
+      {
+        "text": "DESCRIPTION-PLACEHOLDER",
+        "content": "DESCRIPTION-PLACEHOLDER"
+      }
+    ],
+    "salaryRange": {
+      "currency": "USD",
+      "interval": "per-year-salary",
+      "min": 196000,
+      "max": 242000
+    },
+    "salaryDescription": "DESCRIPTION-PLACEHOLDER",
+    "salaryDescriptionPlain": "DESCRIPTION-PLACEHOLDER",
+    "text": "Automation Engineer - Compute Software Performance",
+    "country": "US",
+    "workplaceType": "hybrid",
+    "opening": "DESCRIPTION-PLACEHOLDER",
+    "openingPlain": "DESCRIPTION-PLACEHOLDER",
+    "descriptionBody": "DESCRIPTION-PLACEHOLDER",
+    "descriptionBodyPlain": "DESCRIPTION-PLACEHOLDER",
+    "hostedUrl": "https://jobs.lever.co/zoox/1825c7df-ea96-4a2d-b57b-609a61300382",
+    "applyUrl": "https://jobs.lever.co/zoox/1825c7df-ea96-4a2d-b57b-609a61300382/apply"
+  }
+]
